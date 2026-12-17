@@ -48,6 +48,7 @@ machines.
   now also sells cloud Android phones. Has a free plan.
 - [Octo Browser](https://octobrowser.net/) — profile templates, profile
   transfer between accounts, and an API with openly published rate limits.
+- [TabGecko](https://tabgecko.com/) - Windows and macOS browser with separate Chromium or Firefox profiles for each account and optional team sharing.
 - [Undetectable](https://undetectable.io/) — for Windows and macOS; local
   profiles are unlimited, and paid limits apply to the number of distinct
   browser configurations instead.
